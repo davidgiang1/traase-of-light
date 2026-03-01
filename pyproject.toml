@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "walk_optimizer"
 version = "0.1.0"
 authors = [
-  { name="Example Author", email="author@example.com" },
+  { name="David Giang", email="davidgiang.413@gmail.com" },
 ]
 description = "A CLI tool to calculate optimal 1-hour walk windows based on weather data."
 readme = "README.md"
@@ -17,4 +17,4 @@ dependencies = [
 ]
 
 [project.scripts]
-sun_walk = "walk_optimizer.cli:main"
+tol = "walk_optimizer.cli:main"
