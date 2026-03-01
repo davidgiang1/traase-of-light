@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "walk_optimizer"
+version = "0.1.0"
+authors = [
+  { name="Example Author", email="author@example.com" },
+]
+description = "A CLI tool to calculate optimal 1-hour walk windows based on weather data."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "requests",
+    "pgeocode"
+]
+
+[project.scripts]
+sun_walk = "walk_optimizer.cli:main"
